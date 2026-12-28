@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg?v=2" alt="kirbyFan67 — a starry pink and purple banner with Kirby and the tagline: retro gamer, kirby fan, trans" width="100%">
+  <img src="assets/banner.svg?v=4" alt="kirbyFan67 — a starry pink and purple banner with Kirby and the tagline: retro gamer, kirby fan, trans" width="100%">
 </div>
 
 <h2 align="center">hi, i'm kirbyFan67</h2>
