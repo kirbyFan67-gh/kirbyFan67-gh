@@ -2,37 +2,25 @@
   <img src="assets/banner.svg?v=2" alt="kirbyFan67 — a starry pink and purple banner with Kirby and the tagline: retro gamer, kirby fan, trans" width="100%">
 </div>
 
-<h2 align="center">hi, i'm kirbyFan67! 🌟</h2>
+<h2 align="center">hi, i'm kirbyFan67</h2>
 
 <p align="center">
-  <em>retro gamer &nbsp;·&nbsp; kirby fan &nbsp;·&nbsp; trans 🏳️‍⚧️</em>
-</p>
-
-<p align="center">
-  <a href="https://github.com/kirbyFan67-gh?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-2F81F7?style=for-the-badge&amp;labelColor=1B1638&amp;logo=github&amp;logoColor=white" alt="Browse my GitHub repositories"></a>
-  <img src="assets/trans-flag.svg" width="96" height="28" alt="Trans pride flag">
+  <em>retro gamer · kirby fan · trans 🏳️‍⚧️</em>
 </p>
 
 ---
 
-### 🌸 a little about me
+### about me
 
-hey! i'm **kirbyFan67** — a trans retro gamer with a soft spot for a certain pink puffball. i mostly play games, but every now and then i get the urge to build something with code. this github is my little corner for those side quests.
+i spend most of my free time playing old games, but occasionally i get the urge to build something from scratch. this is where i dump my random scripts, tools, and game projects.
 
-| 🎮 **player one** | |
-| :--- | :--- |
-| **name** | kirbyFan67 |
-| **class** | pink puff · retro gamer |
-| **main** | Kirby |
-| **side quest** | building things with code |
-| **status** | trans 🏳️‍⚧️ |
+### into
 
-### 🎮 what i'm into
+- kirby (especially super star and the gba games)
+- retro consoles, romhacks, and 100% completions
+- messing around in unity and making small desktop tools
 
-- 🌸 **Kirby** — pink, round, and powered by friendship (and stars).
-- 🕹️ **Retro games** — old classics, hidden gems, and the occasional 100% run.
-
-### 🧰 toolbox
+### stuff i use
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
@@ -50,7 +38,7 @@ hey! i'm **kirbyFan67** — a trans retro gamer with a soft spot for a certain p
 <div align="center">
   <img src="assets/star.png" width="44" alt="Pixel art Kirby on a smiling yellow star">
   <br>
-  <sub>thank you for stopping by! take a fresh star 🌟</sub>
+  <sub>thanks for stopping by 🌟</sub>
   <br><br>
   <img src="assets/trans-flag.svg" width="72" height="21" alt="Trans pride flag">
 </div>
